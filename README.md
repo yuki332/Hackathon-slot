@@ -1,20 +1,38 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Hackathon Theme Slot Machine
 
-# Run and deploy your AI Studio app
+ハッカソンのテーマをスロットマシン風に決められるWebアプリです。ブレストタイマー付き。
 
-This contains everything you need to run your app locally.
+**Demo:** https://yuki332.github.io/Hackathon-slot/
 
-View your app in AI Studio: https://ai.studio/apps/b6afc197-2620-472c-800e-95e963d5e106
+## Features
+
+- スロットを回してハッカソンのお題をランダム生成（Target User / What の2軸）
+- ブレインストーミングタイマー（時間クリックで自由に編集可能）
+- お題リストのカスタマイズ（追加・編集・削除、localStorageに保存）
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Deploy
+
+GitHub Pages で自動デプロイされます。`main` ブランチに push すると GitHub Actions が走り、ビルド結果が公開されます。
+
+### GitHub Pages の設定
+
+1. リポジトリの **Settings > Pages** を開く
+2. **Source** を **GitHub Actions** に変更
+3. `main` ブランチに push すると自動デプロイ
+
+## Tech Stack
+
+- React 19 + TypeScript
+- Vite
+- Tailwind CSS v4
+- Motion (Framer Motion)
+- Lucide React Icons
