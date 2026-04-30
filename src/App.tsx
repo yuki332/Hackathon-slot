@@ -1,11 +1,6 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Play, Pause, RotateCw, Timer, Target, Cpu, Lightbulb, Volume2, Settings, Plus, Trash2, X, Save } from 'lucide-react';
+import { RotateCw, Target, Cpu, Settings, Plus, Trash2, X } from 'lucide-react';
 
 // --- Default Theme Data ---
 const DEFAULT_TARGETS = [
